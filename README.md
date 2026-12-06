@@ -44,6 +44,4 @@ Custom utility & PvP client mod for **Minecraft Forge 1.21.11** running on **Jav
 
 - **Open ClickGUI:** `Right Shift` (`key.m1cheatmine.open_gui`)
 - **Freelook:** `V` (`key.m1cheatmine.freelook`)
-eof
 
-Mình vừa tạo file `README.md` tổng hợp môi trường Forge 1.21.11, tính năng chính, phím tắt và cách build bằng Gradle. Bạn có muốn thêm mục nào khác (như danh sách đầy đủ từng module hoặc hướng dẫn cài đặt vào thư mục `mods`) vào `README.md` không?
